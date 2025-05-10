@@ -11,5 +11,5 @@ To play you can use the Pixel Dungeon client(Android only) or Shattered Pixel Du
 
  ***
 ## Client
-[Shattered Pixel Dungeon client](https://github.com/Nikita22007/shattered-pixel-dungeon-multiplayer-client/releases/tag/latest_snapshot) release for Android and desktop
-[Pixel Dungeon client](https://github.com/Nikita22007/pixel-dungeon-multiplayer/releases/tag/latest_snapshot) release for Android
+* [Shattered Pixel Dungeon client](https://github.com/Nikita22007/shattered-pixel-dungeon-multiplayer-client/releases/tag/latest_snapshot) release for Android and desktop
+* [Pixel Dungeon client](https://github.com/Nikita22007/pixel-dungeon-multiplayer/releases/tag/latest_snapshot) release for Android
