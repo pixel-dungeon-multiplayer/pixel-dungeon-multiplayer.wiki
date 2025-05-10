@@ -1,4 +1,3 @@
-# Pixel Dungeon multiplayer
 To play you can use the Pixel Dungeon client(Android only) or Shattered Pixel Dungeon client(Android, desktop, iOS) and a PD server to play on
 
 ***
