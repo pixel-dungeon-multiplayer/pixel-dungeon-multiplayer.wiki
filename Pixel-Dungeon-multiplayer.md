@@ -6,7 +6,7 @@ To play you can use the Pixel Dungeon client(Android only) or Shattered Pixel Du
 * You can join this [discord server](https://discord.gg/JUsNjbTkYA) and run /restart 
 * You can host your own server with [Termux](https://github.com/termux/termux-app#f-droid) by running `curl https://raw.githubusercontent.com/TextualMold9830/MPPDServerJar/refs/heads/main/scripts/termuxsetup.sh | bash`
 * If you are on MacOS or Linux you can run `https://raw.githubusercontent.com/TextualMold9830/MPPDServerJar/refs/heads/main/scripts/macnlinuxsetup.sh`
-* If you are on Windows you need Java 21 to run the [server](https://github.com/TextualMold9830/MPPDServerJar/releases/download/Stable/MPPDServer.jar)
+* If you are on Windows you need Java 21 or later to run the [server](https://github.com/TextualMold9830/MPPDServerJar/releases/download/Stable/MPPDServer.jar)
 
  ***
 ## Client
